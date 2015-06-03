@@ -2364,6 +2364,7 @@ public class Controller
             mCrashRecoveryHandler.clearState();
             mTabControl.removeTab(getCurrentTab());
             mActivity.finish();
+            Runtime.getRuntime().exit(0);
             return;
         }
         final Tab current = mTabControl.getCurrentTab();
