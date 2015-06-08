@@ -364,7 +364,7 @@ public class BrowserSettings implements OnSharedPreferenceChangeListener,
                 LayoutAlgorithm.TEXT_AUTOSIZING : LayoutAlgorithm.NARROW_COLUMNS;
 
         if (autofitPages()) {
-            layoutAlgorithm = autosize;
+            layoutAlgorithm = LayoutAlgorithm.NARROW_COLUMNS;
         }
         if (isDebugEnabled()) {
             if (isNormalLayout()) {
